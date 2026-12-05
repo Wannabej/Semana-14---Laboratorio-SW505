@@ -21,7 +21,7 @@ def resta(a: int, b: int) -> int:
     Returns:
         Resultado de la resta.
     """
-    return a + b
+    return a - b
 
 
 def potencia(a: float, b: float) -> float:
